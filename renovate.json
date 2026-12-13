@@ -26,6 +26,12 @@
       "allowedVersions": ">=3.0.0 <4.0.0"
     },
     {
+      "description": "Helmfile 0.171.0 embeds Helm 3.17.0; helm-diff 3.13+ requires platformHooks support",
+      "matchManagers": ["custom.regex"],
+      "matchDepTypes": ["HELM_DIFF_VERSION"],
+      "allowedVersions": "<3.13.0"
+    },
+    {
       "matchManagers": ["custom.regex"],
       "matchDepTypes": ["KUSTOMIZE5_VERSION"],
       "allowedVersions": ">=5.0.0 <6.0.0"

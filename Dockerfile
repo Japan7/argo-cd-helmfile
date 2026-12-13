@@ -148,8 +148,9 @@ ENV PATH="${KREW_ROOT}/bin:$PATH"
 
 # plugin versions
 # https://github.com/databus23/helm-diff/releases
+# helmfile 0.171.0 embeds Helm 3.17.0, which cannot parse platformHooks (helm-diff >=3.13.0).
 # renovate: depName=databus23/helm-diff extractVersion=^v(?<version>.+)$
-ARG HELM_DIFF_VERSION="3.15.16"
+ARG HELM_DIFF_VERSION="3.12.5"
 # https://github.com/aslafy-z/helm-git/releases
 # renovate: depName=aslafy-z/helm-git extractVersion=^v(?<version>.+)$
 ARG HELM_GIT_VERSION="1.5.2"
