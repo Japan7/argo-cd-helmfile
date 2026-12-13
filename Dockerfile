@@ -85,7 +85,7 @@ ARG HELM2_VERSION="v2.17.0"
 ARG HELM3_VERSION="v3.22.2"
 # https://github.com/helmfile/helmfile/releases
 # renovate: depName=helmfile/helmfile extractVersion=^v(?<version>.+)$
-ARG HELMFILE_VERSION="0.171.0"
+ARG HELMFILE_VERSION="1.9.0"
 # https://github.com/kubernetes-sigs/kustomize/releases
 # renovate: depName=kubernetes-sigs/kustomize extractVersion=^kustomize/v(?<version>.+)$
 ARG KUSTOMIZE5_VERSION="5.8.3"
