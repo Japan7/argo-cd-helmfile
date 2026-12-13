@@ -104,7 +104,7 @@ ARG KUBESEAL_VERSION="0.30.0"
 ARG KUBECTL_VERSION="v1.37.4"
 # https://github.com/kubernetes-sigs/krew/releases/
 # renovate: depName=kubernetes-sigs/krew
-ARG KREW_VERSION="v0.4.5"
+ARG KREW_VERSION="v0.5.0"
 
 # wget -qO "/usr/local/bin/jq"       "https://github.com/stedolan/jq/releases/download/jq-${JQ_VERSION}/jq-linux64" && \
 RUN \
