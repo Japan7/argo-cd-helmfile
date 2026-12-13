@@ -88,7 +88,7 @@ ARG HELM3_VERSION="v3.22.2"
 ARG HELMFILE_VERSION="0.171.0"
 # https://github.com/kubernetes-sigs/kustomize/releases
 # renovate: depName=kubernetes-sigs/kustomize extractVersion=^kustomize/v(?<version>.+)$
-ARG KUSTOMIZE5_VERSION="5.6.0"
+ARG KUSTOMIZE5_VERSION="5.8.3"
 # https://github.com/getsops/sops/releases
 # renovate: depName=getsops/sops
 ARG SOPS_VERSION="v3.13.3"
