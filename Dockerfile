@@ -155,7 +155,7 @@ ARG HELM_DIFF_VERSION="3.12.5"
 ARG HELM_GIT_VERSION="1.4.1"
 # https://github.com/jkroepke/helm-secrets/releases
 # renovate: depName=jkroepke/helm-secrets extractVersion=^v(?<version>.+)$
-ARG HELM_SECRETS_VERSION="4.7.7"
+ARG HELM_SECRETS_VERSION="4.7.11"
 
 RUN \
   helm-v3 plugin install https://github.com/databus23/helm-diff   --version ${HELM_DIFF_VERSION} && \
