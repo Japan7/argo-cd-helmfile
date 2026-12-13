@@ -94,7 +94,7 @@ ARG KUSTOMIZE5_VERSION="5.6.0"
 ARG SOPS_VERSION="v3.13.3"
 # https://github.com/mikefarah/yq/releases
 # renovate: depName=mikefarah/yq
-ARG YQ_VERSION="v4.45.4"
+ARG YQ_VERSION="v4.54.3"
 
 # relevant for kubectl if installed
 # renovate: depName=bitnami-labs/sealed-secrets extractVersion=^v(?<version>.+)$
