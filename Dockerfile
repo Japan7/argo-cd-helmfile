@@ -4,11 +4,7 @@
 # docker run --rm -ti             --entrypoint bash foobar
 # docker run --rm -ti --user root --entrypoint bash foobar
 
-ARG BASE_IMAGE=docker.io/library/ubuntu:24.04
-
-FROM $BASE_IMAGE
-
-LABEL org.opencontainers.image.source https://github.com/travisghansen/argo-cd-helmfile
+FROM ubuntu:24.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ARGOCD_USER_ID=999
@@ -78,26 +74,36 @@ RUN groupadd -g $ARGOCD_USER_ID argocd && \
 
 # binary versions
 # https://github.com/FiloSottile/age/releases
+# renovate: depName=FiloSottile/age
 ARG AGE_VERSION="v1.2.0"
 # install via apt for now
 #ARG JQ_VERSION="1.6"
+# renovate: depName=helm/helm
 ARG HELM2_VERSION="v2.17.0"
 # https://github.com/helm/helm/releases
+# renovate: depName=helm/helm
 ARG HELM3_VERSION="v3.17.3"
 # https://github.com/helmfile/helmfile/releases
+# renovate: depName=helmfile/helmfile extractVersion=^v(?<version>.+)$
 ARG HELMFILE_VERSION="0.171.0"
 # https://github.com/kubernetes-sigs/kustomize/releases
+# renovate: depName=kubernetes-sigs/kustomize extractVersion=^kustomize/v(?<version>.+)$
 ARG KUSTOMIZE5_VERSION="5.6.0"
 # https://github.com/getsops/sops/releases
+# renovate: depName=getsops/sops
 ARG SOPS_VERSION="v3.10.2"
 # https://github.com/mikefarah/yq/releases
+# renovate: depName=mikefarah/yq
 ARG YQ_VERSION="v4.45.4"
 
 # relevant for kubectl if installed
+# renovate: depName=bitnami-labs/sealed-secrets extractVersion=^v(?<version>.+)$
 ARG KUBESEAL_VERSION="0.30.0"
 # curl -v -L 'https://dl.k8s.io/release/stable.txt'
+# renovate: depName=kubernetes/kubernetes
 ARG KUBECTL_VERSION="v1.32.5"
 # https://github.com/kubernetes-sigs/krew/releases/
+# renovate: depName=kubernetes-sigs/krew
 ARG KREW_VERSION="v0.4.5"
 
 # wget -qO "/usr/local/bin/jq"       "https://github.com/stedolan/jq/releases/download/jq-${JQ_VERSION}/jq-linux64" && \
@@ -142,10 +148,13 @@ ENV PATH="${KREW_ROOT}/bin:$PATH"
 
 # plugin versions
 # https://github.com/databus23/helm-diff/releases
+# renovate: depName=databus23/helm-diff extractVersion=^v(?<version>.+)$
 ARG HELM_DIFF_VERSION="3.12.2"
 # https://github.com/aslafy-z/helm-git/releases
+# renovate: depName=aslafy-z/helm-git extractVersion=^v(?<version>.+)$
 ARG HELM_GIT_VERSION="1.4.0"
 # https://github.com/jkroepke/helm-secrets/releases
+# renovate: depName=jkroepke/helm-secrets extractVersion=^v(?<version>.+)$
 ARG HELM_SECRETS_VERSION="4.6.5"
 
 RUN \

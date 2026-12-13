@@ -1,0 +1,34 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>Japan7/renovate-config"],
+  "forkProcessing": "enabled",
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Update Dockerfile version arguments from GitHub releases",
+      "managerFilePatterns": ["/^Dockerfile$/"],
+      "matchStrings": [
+        "# renovate: depName=(?<depName>[^\\s]+)(?: extractVersion=(?<extractVersion>[^\\s]+))?\\r?\\nARG (?<depType>[A-Z0-9_]+_VERSION)=\"(?<currentValue>[^\"]+)\""
+      ],
+      "datasourceTemplate": "github-releases",
+      "versioningTemplate": "semver"
+    }
+  ],
+  "packageRules": [
+    {
+      "matchManagers": ["custom.regex"],
+      "matchDepTypes": ["HELM2_VERSION"],
+      "allowedVersions": ">=2.0.0 <3.0.0"
+    },
+    {
+      "matchManagers": ["custom.regex"],
+      "matchDepTypes": ["HELM3_VERSION"],
+      "allowedVersions": ">=3.0.0 <4.0.0"
+    },
+    {
+      "matchManagers": ["custom.regex"],
+      "matchDepTypes": ["KUSTOMIZE5_VERSION"],
+      "allowedVersions": ">=5.0.0 <6.0.0"
+    }
+  ]
+}
