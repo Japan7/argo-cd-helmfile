@@ -98,7 +98,7 @@ ARG YQ_VERSION="v4.54.3"
 
 # relevant for kubectl if installed
 # renovate: depName=bitnami-labs/sealed-secrets extractVersion=^v(?<version>.+)$
-ARG KUBESEAL_VERSION="0.30.0"
+ARG KUBESEAL_VERSION="0.41.2"
 # curl -v -L 'https://dl.k8s.io/release/stable.txt'
 # renovate: depName=kubernetes/kubernetes
 ARG KUBECTL_VERSION="v1.37.4"
