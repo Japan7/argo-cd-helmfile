@@ -75,14 +75,14 @@ RUN groupadd -g $ARGOCD_USER_ID argocd && \
 # binary versions
 # https://github.com/FiloSottile/age/releases
 # renovate: depName=FiloSottile/age
-ARG AGE_VERSION="v1.2.0"
+ARG AGE_VERSION="v1.4.0"
 # install via apt for now
 #ARG JQ_VERSION="1.6"
 # renovate: depName=helm/helm
 ARG HELM2_VERSION="v2.17.0"
 # https://github.com/helm/helm/releases
 # renovate: depName=helm/helm
-ARG HELM3_VERSION="v3.17.3"
+ARG HELM3_VERSION="v3.22.2"
 # https://github.com/helmfile/helmfile/releases
 # renovate: depName=helmfile/helmfile extractVersion=^v(?<version>.+)$
 ARG HELMFILE_VERSION="0.171.0"
@@ -91,7 +91,7 @@ ARG HELMFILE_VERSION="0.171.0"
 ARG KUSTOMIZE5_VERSION="5.6.0"
 # https://github.com/getsops/sops/releases
 # renovate: depName=getsops/sops
-ARG SOPS_VERSION="v3.10.2"
+ARG SOPS_VERSION="v3.13.3"
 # https://github.com/mikefarah/yq/releases
 # renovate: depName=mikefarah/yq
 ARG YQ_VERSION="v4.45.4"
@@ -155,7 +155,7 @@ ARG HELM_DIFF_VERSION="3.12.5"
 ARG HELM_GIT_VERSION="1.4.1"
 # https://github.com/jkroepke/helm-secrets/releases
 # renovate: depName=jkroepke/helm-secrets extractVersion=^v(?<version>.+)$
-ARG HELM_SECRETS_VERSION="4.6.5"
+ARG HELM_SECRETS_VERSION="4.7.7"
 
 RUN \
   helm-v3 plugin install https://github.com/databus23/helm-diff   --version ${HELM_DIFF_VERSION} && \
