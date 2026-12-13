@@ -149,7 +149,7 @@ ENV PATH="${KREW_ROOT}/bin:$PATH"
 # plugin versions
 # https://github.com/databus23/helm-diff/releases
 # renovate: depName=databus23/helm-diff extractVersion=^v(?<version>.+)$
-ARG HELM_DIFF_VERSION="3.12.5"
+ARG HELM_DIFF_VERSION="3.15.16"
 # https://github.com/aslafy-z/helm-git/releases
 # renovate: depName=aslafy-z/helm-git extractVersion=^v(?<version>.+)$
 ARG HELM_GIT_VERSION="1.5.2"
