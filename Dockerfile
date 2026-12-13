@@ -152,7 +152,7 @@ ENV PATH="${KREW_ROOT}/bin:$PATH"
 ARG HELM_DIFF_VERSION="3.12.5"
 # https://github.com/aslafy-z/helm-git/releases
 # renovate: depName=aslafy-z/helm-git extractVersion=^v(?<version>.+)$
-ARG HELM_GIT_VERSION="1.4.1"
+ARG HELM_GIT_VERSION="1.5.2"
 # https://github.com/jkroepke/helm-secrets/releases
 # renovate: depName=jkroepke/helm-secrets extractVersion=^v(?<version>.+)$
 ARG HELM_SECRETS_VERSION="4.7.11"
