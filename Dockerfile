@@ -101,7 +101,7 @@ ARG YQ_VERSION="v4.55.1"
 ARG KUBESEAL_VERSION="0.41.2"
 # curl -v -L 'https://dl.k8s.io/release/stable.txt'
 # renovate: depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION="v1.37.4"
+ARG KUBECTL_VERSION="v1.38.0"
 # https://github.com/kubernetes-sigs/krew/releases/
 # renovate: depName=kubernetes-sigs/krew
 ARG KREW_VERSION="v0.5.0"
